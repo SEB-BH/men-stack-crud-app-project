@@ -20,7 +20,7 @@ This project requires an understanding of full-stack authenticated applications 
 
 [Project Requirements PDF](./project-requirements/assets/project-requirements.pdf)
 
-[Project Requirements Google Sheets](https://docs.google.com/spreadsheets/d/1pFC-UECiwA1WIAPr8elKyKrO-Cq3-7R7bdsg1R2tDyQ/edit)
+[Project Requirements Google Sheets](https://docs.google.com/spreadsheets/d/1w6WQ1RQHqy0ZwtvJH6lgWin_pWk6qosiVIIObZG67vM/edit?usp=sharing)
 
 <!-- ### Extras
 
